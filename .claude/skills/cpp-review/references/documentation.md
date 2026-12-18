@@ -27,8 +27,6 @@ Extracted text can lose symbols in formulas. Use the `Read` tool with `pages` to
 | *A Tour of C++* | Section, and advice number in brackets | PDF page - 13 |
 | *C++ Software Design* | Guideline number | PDF page, written as `PDF p.` (the file has no printed page numbers) |
 | *Beautiful C++* | Chapter and Core Guideline ID | Chapter start page from the table below |
-| *Options, Futures, and Other Derivatives* | Section | PDF page - 22 |
-| *Lecture 7: Black-Scholes Theory* | Section or equation number | PDF page, written as `PDF p.` |
 | C++ Core Guidelines (online) | Rule ID | None |
 
 ## A Tour of C++
@@ -92,8 +90,3 @@ There is no local copy. The contents below come from the [publisher's page](http
 | 5.4 | ES.22 | 275 | Don't declare a variable until you have a value to initialize it with |
 | 5.5 | Per.7 | 285 | Design to enable optimization |
 | 5.6 | E.6 | 293 | Use RAII to prevent leaks |
-
-## Mathematics References
-
-- ***Options, Futures, and Other Derivatives*:** Use it for pricing formulas, boundary conditions, and limits. Chapter 14 covers Black-Scholes-Merton.
-- ***Lecture 7: Black-Scholes Theory*:** Use it for derivations.
