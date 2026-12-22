@@ -1,1 +1,0 @@
-# Triple-Redundant Flight Computer

@@ -1,4 +1,2 @@
-.claude/used_documentation/
-build/*
-!build/.gitkeep
-gcm.cache/
+.claude/critical_documentation
+.claude/used_documentation
